@@ -1,0 +1,7 @@
+=== Petra Telecom Operational Recommendation ===
+Chosen Decision Threshold: 0.65
+Expected Recall: 0.0329
+Expected Precision: 1.0000
+Projected Monthly Alerts: 55.6 per 10k customers
+
+Business Logic: This configuration maximizes churn detection within the 150-alert capacity.
